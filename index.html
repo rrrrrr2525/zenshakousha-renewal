@@ -32,82 +32,8 @@
       </div>
 
       <div class="hero-visual hero-visual-single">
-        <svg class="hv-diagram" viewBox="0 0 1000 480" role="img" aria-label="前者と後者、人との関係の見え方の違い。前者は盤の上でみんなが矢印でつながっている網目状の関係。後者は自分を中心に一人ひとりとつながり、そのうち一方向だけが強いスポットライトで照らされている。" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <symbol id="hvPerson" viewBox="0 0 24 34">
-              <circle cx="12" cy="6.5" r="6.5"/>
-              <path d="M12 15c-6 0-10.5 4.8-10.5 10.5V34h21v-8.5C22.5 19.8 18 15 12 15z"/>
-            </symbol>
-            <marker id="hvArrowZen" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto">
-              <path d="M0,0 L7,3.5 L0,7 Z" class="hv-arrowhead-zen"/>
-            </marker>
-            <marker id="hvArrowKo" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto">
-              <path d="M0,0 L7,3.5 L0,7 Z" class="hv-arrowhead-ko"/>
-            </marker>
-          </defs>
-
-          <line x1="500" y1="20" x2="500" y2="460" class="hv-divider"/>
-
-          <!-- ===== 前者：網目状につながる盤 ===== -->
-          <g class="hv-zen">
-            <polygon points="70,150 400,140 365,300 35,290" class="hv-plane"/>
-
-            <!-- 全員が互いにつながる矢印 -->
-            <g class="hv-arrows" fill="none" marker-end="url(#hvArrowZen)">
-              <path d="M150 165 L300 155"/>
-              <path d="M300 155 L220 215"/>
-              <path d="M220 215 L150 165"/>
-              <path d="M220 215 L120 250"/>
-              <path d="M220 215 L310 255"/>
-              <path d="M120 250 L310 255"/>
-              <path d="M150 165 L120 250"/>
-              <path d="M300 155 L310 255"/>
-            </g>
-            <!-- 外にも開いている（盤の外へのつながり） -->
-            <g class="hv-arrows-out" fill="none" marker-end="url(#hvArrowZen)">
-              <path d="M150 165 L95 105"/>
-              <path d="M300 155 L355 100"/>
-              <path d="M120 250 L55 290"/>
-              <path d="M310 255 L370 305"/>
-            </g>
-
-            <use href="#hvPerson" x="132" y="135" width="36" height="51" class="hv-figure"/>
-            <use href="#hvPerson" x="282" y="125" width="36" height="51" class="hv-figure"/>
-            <use href="#hvPerson" x="202" y="186" width="36" height="51" class="hv-figure hv-figure-main"/>
-            <use href="#hvPerson" x="100" y="222" width="36" height="51" class="hv-figure"/>
-            <use href="#hvPerson" x="292" y="227" width="36" height="51" class="hv-figure"/>
-
-            <rect x="30" y="400" width="70" height="46" rx="8" class="hv-tag"/>
-            <text x="65" y="423" text-anchor="middle" class="hv-tag-text">前</text>
-            <text x="116" y="423" text-anchor="start" class="hv-caption">全員が矢印でつながって見える</text>
-          </g>
-
-          <!-- ===== 後者：自分中心＋一方向の光 ===== -->
-          <g class="hv-ko">
-            <!-- スポットライト（一方向だけ強い） -->
-            <polygon points="705,320 825,40 945,90" class="hv-spot-outer"/>
-            <polygon points="705,320 835,110 895,150" class="hv-spot-inner"/>
-
-            <g class="hv-arrows" fill="none" marker-end="url(#hvArrowKo)">
-              <path d="M705 320 L645 165"/>
-              <path d="M705 320 L865 290"/>
-              <path d="M705 320 L605 260"/>
-              <path d="M705 320 L845 150"/>
-            </g>
-
-            <use href="#hvPerson" x="625" y="130" width="34" height="48" class="hv-figure"/>
-            <use href="#hvPerson" x="825" y="115" width="34" height="48" class="hv-figure hv-figure-lit"/>
-            <use href="#hvPerson" x="585" y="228" width="34" height="48" class="hv-figure"/>
-            <use href="#hvPerson" x="845" y="258" width="34" height="48" class="hv-figure"/>
-            <use href="#hvPerson" x="687" y="292" width="40" height="56" class="hv-figure hv-figure-main"/>
-
-            <rect x="900" y="400" width="70" height="46" rx="8" class="hv-tag"/>
-            <text x="935" y="423" text-anchor="middle" class="hv-tag-text">後</text>
-            <text x="884" y="423" text-anchor="end" class="hv-caption">自分起点、強く見えるのは一方向だけ</text>
-          </g>
-        </svg>
+        <img class="hv-diagram-img" src="assets/img/hero-zengo-diagram.jpg" alt="前者と後者、人との関係の見え方の違い。前者は盤の上でみんなが線でつながっている網目状の関係。後者は自分を中心に一人ひとりとつながり、そのうち一方向だけが強いスポットライトで照らされている。" loading="eager">
       </div>
-      <p class="hero-visual-caption hv-scroll-hint">← 横にスクロールできます →</p>
       <p class="hero-visual-caption">くわしくは <a href="/view/">認知のパターン</a>・<a href="/dimension/">意識のパターン</a> へ</p>
     </div>
   </section>

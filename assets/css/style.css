@@ -255,48 +255,11 @@ nav.main-nav a.top-link:hover, nav.main-nav a.top-link.active{
 
 .hero-visual-single{
   max-width:760px; margin:0 auto; background:var(--bg-elevated); border:1px solid var(--border);
-  border-radius:var(--radius); box-shadow:var(--shadow-lg); padding:24px 24px 20px;
-  overflow-x:auto;
+  border-radius:var(--radius); box-shadow:var(--shadow-lg); padding:16px;
 }
-.hv-diagram{width:100%; height:auto; display:block;}
-
-@media (max-width: 640px){
-  .hv-diagram{width:640px; max-width:none;}
-}
-.hv-divider{stroke:var(--border); stroke-width:2;}
-.hv-arrowhead-zen{fill:var(--accent);}
-.hv-arrowhead-ko{fill:var(--accent2);}
-
-.hv-zen .hv-plane{fill:var(--accent-soft); stroke:var(--accent); stroke-width:1.5; opacity:.8;}
-.hv-zen .hv-arrows path{stroke:var(--accent); stroke-width:2;}
-.hv-zen .hv-arrows-out path{stroke:var(--accent); stroke-width:1.6; opacity:.55;}
-.hv-zen .hv-figure{fill:var(--accent);}
-.hv-zen .hv-figure-main{fill:var(--accent);}
-.hv-zen .hv-tag{fill:var(--accent);}
-
-.hv-ko .hv-spot-outer{fill:var(--accent2); opacity:.14;}
-.hv-ko .hv-spot-inner{fill:var(--accent2); opacity:.28;}
-.hv-ko .hv-arrows path{stroke:var(--accent2); stroke-width:2;}
-.hv-ko .hv-figure{fill:var(--accent2); opacity:.55;}
-.hv-ko .hv-figure-main{opacity:1;}
-.hv-ko .hv-figure-lit{opacity:1;}
-.hv-ko .hv-tag{fill:var(--accent2);}
-
-.hv-tag-text{
-  font-family:"Zen Maru Gothic","Noto Sans JP",sans-serif; font-weight:700; font-size:26px;
-  fill:#fff; dominant-baseline:central;
-}
-.hv-caption{font-family:"Noto Sans JP",sans-serif; font-size:15px; fill:var(--text-muted); dominant-baseline:central;}
+.hv-diagram-img{width:100%; height:auto; display:block; border-radius:var(--radius-sm);}
 
 .hero-visual-caption{text-align:center; font-size:.82rem; color:var(--text-muted); margin:14px 0 0;}
-.hv-scroll-hint{display:none; font-size:.76rem; margin:10px 0 0;}
-@media (max-width: 640px){
-  .hv-scroll-hint{display:block;}
-}
-
-@media (max-width: 680px){
-  .hv-caption{font-size:19px;}
-}
 
 /* ---------- LP sections ---------- */
 .eyebrow-center{text-align:center; margin-bottom:8px;}
