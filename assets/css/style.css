@@ -422,6 +422,33 @@ nav.main-nav a.top-link:hover, nav.main-nav a.top-link.active{
 .breadcrumb{font-size:.82rem; color:var(--text-muted); margin-bottom:18px;}
 .breadcrumb a{color:var(--text-muted);}
 
+/* ---------- 整理版／原文タブ ---------- */
+.content-tabs{
+  display:inline-flex; gap:4px; padding:4px; margin:4px 0 28px;
+  background:var(--bg-elevated); border:1px solid var(--border); border-radius:999px;
+  max-width:100%; overflow-x:auto;
+}
+.content-tab{
+  appearance:none; border:none; background:none; cursor:pointer; white-space:nowrap;
+  font-family:inherit; font-size:.86rem; font-weight:700; color:var(--text-muted);
+  padding:9px 18px; border-radius:999px; transition:background .15s, color .15s;
+}
+.content-tab:hover{color:var(--text);}
+.content-tab.active{background:var(--accent); color:#fff;}
+.tab-panel[hidden]{display:none;}
+.original-note{
+  background:var(--accent2-soft); border-left:4px solid var(--accent2);
+  padding:14px 18px; border-radius:var(--radius-sm); font-size:.88rem; color:var(--text-muted);
+  margin-bottom:28px;
+}
+.original-note a{font-weight:700;}
+.quote-line{padding-left:1.4em;}
+
+@media (max-width:560px){
+  .content-tabs{display:flex; width:100%;}
+  .content-tab{flex:1; text-align:center; padding:9px 10px;}
+}
+
 /* ---------- One-page LP (jump nav + sections) ---------- */
 .jump-nav{
   position:sticky; top:65px; z-index:40;

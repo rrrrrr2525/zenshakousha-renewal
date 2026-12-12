@@ -130,6 +130,26 @@
     sections.forEach(function (s) { io.observe(s); });
   }
 
+  function initContentTabs() {
+    document.querySelectorAll('.content-tabs').forEach(function (tabs) {
+      var buttons = tabs.querySelectorAll('.content-tab');
+      var panels = tabs.parentElement.querySelectorAll(':scope > .tab-panel');
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-tab');
+          buttons.forEach(function (b) {
+            var on = b === btn;
+            b.classList.toggle('active', on);
+            b.setAttribute('aria-selected', on ? 'true' : 'false');
+          });
+          panels.forEach(function (p) {
+            p.hidden = p.getAttribute('data-tab-panel') !== target;
+          });
+        });
+      });
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     loadPartial('site-header-slot', 'header.html', function () {
       initNavToggle();
@@ -142,5 +162,6 @@
     });
     initReveal();
     initJumpNav();
+    initContentTabs();
   });
 })();
